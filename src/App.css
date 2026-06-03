@@ -1,38 +1,157 @@
-.App {
+body {
+  margin: 0;
+  background: #1e293b;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1,
+h2 {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.sub-title {
+  text-align: center;
+  color: #cbd5e1;
+  margin-bottom: 30px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.score-form {
   display: flex;
-  flex-direction: column;
+  gap: 10px;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background: #334155;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
 }
 
-.App-link {
-  color: #61dafb;
+.score-form input {
+  width: 120px;
+  height: 35px;
+  padding: 5px;
+  box-sizing: border-box;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.score-form button {
+  height: 35px;
+  padding: 0 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: bold;
+}
+
+.cancel-btn {
+  background: #94a3b8 !important;
+}
+
+.preview {
+  background: #0f172a;
+  color: yellow;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.control-box {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #334155;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.control-box input,
+.control-box select {
+  height: 35px;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.control-box input {
+  width: 220px;
+}
+
+.control-box select {
+  width: 150px;
+}
+
+.stats-box {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.stats-box div {
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stats-box strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #93c5fd;
+}
+
+.stats-box span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #334155;
+}
+
+th,
+td {
+  border: 1px solid #64748b;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #0f172a;
+}
+
+td button {
+  padding: 5px 12px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: bold;
+}
+
+.delete-btn {
+  background: #f87171;
+}
+
+@media (max-width: 900px) {
+  .stats-box {
+    grid-template-columns: repeat(2, 1fr);
   }
-  to {
-    transform: rotate(360deg);
+
+  table {
+    font-size: 13px;
   }
 }
